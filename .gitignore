@@ -1,0 +1,34 @@
+# Java & Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# IDE Files
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.settings/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# MongoDB Data
+/tmp/mongodb-data/
+
+# Logs
+logs/
+*.log
+
+# Spring Boot
+spring.log
+
+# Maven Wrapper
+.mvn/wrapper/maven-wrapper.jar

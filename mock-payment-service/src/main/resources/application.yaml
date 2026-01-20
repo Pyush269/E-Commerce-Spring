@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: mock-payment-service
+
+server:
+  port: 8081
+
+ecommerce:
+  webhook:
+    url: http://localhost:8080/api/webhooks/payment
+
+logging:
+  level:
+    com.payment: DEBUG
